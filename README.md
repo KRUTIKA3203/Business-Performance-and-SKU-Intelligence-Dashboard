@@ -228,6 +228,23 @@ DIVIDE(
 - Preventing misleading insights when analyzing a single SKU
 
 ---
+# What I Learned
+
+Through this project I developed practical experience in:
+
+- Building **data pipelines from SQL to Power BI**
+- Transforming raw data into **analysis-ready datasets**
+- Designing **multi-layer analytical dashboards**
+- Writing **advanced SQL queries and analytical views**
+- Creating **DAX measures for business calculations**
+- Implementing **time intelligence calculations**
+- Performing **SKU-level demand diagnostics**
+- Analyzing **inventory efficiency and lost revenue**
+- Evaluating **forecast accuracy and operational risk**
+- Structuring dashboards for **clear business storytelling**
+- Communicating insights effectively through **data visualization**
+
+---
 
 # Tools Used
 
