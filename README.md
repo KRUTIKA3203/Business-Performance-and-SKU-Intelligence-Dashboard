@@ -18,21 +18,21 @@ The solution combines **data engineering (SQL)** with **business analytics and v
 # 📷 Dashboard Preview
 
 ## Company Performance Overview
-![Company Performance Dashboard](DASHBOARD/1ST-SLIDE.jpg)
+![Company Performance Dashboard](DASHBOARD/1ST-PAGE.jpg)
 
 This page provides a portfolio level overview of business performance including revenue contribution, regional distribution, promotion impact, and category mix.
 
 ---
 
 ## SKU Performance & Demand Behavior
-![SKU Performance Dashboard](DASHBOARD/2ND-SLIDE.jpg)
+![SKU Performance Dashboard](DASHBOARD/2ND-PAGE.jpg)
 
 This page analyzes weekly demand patterns, stock levels, seasonality, and SKU lifecycle behavior.
 
 ---
 
 ## Demand Drivers, Inventory Risk & Forecast Performance
-![Forecast and Inventory Dashboard](DASHBOARD/3RD-SLIDE.jpg)
+![Forecast and Inventory Dashboard](DASHBOARD/3RD-PAGE.jpg)
 
 This page evaluates forecasting reliability, inventory risks, and external factors influencing demand.
 
